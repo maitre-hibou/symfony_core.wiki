@@ -1,1 +1,0 @@
-Welcome to Symfony Core documentation.
